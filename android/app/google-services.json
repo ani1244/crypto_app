@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1045807099584",
+    "project_id": "aslcrypto",
+    "storage_bucket": "aslcrypto.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1045807099584:android:b62a4d87d580699cd2c725",
+        "android_client_info": {
+          "package_name": "com.aslcoins"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADYJ0cprveIevfcsWusejRoYZxHJ3GNhU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
